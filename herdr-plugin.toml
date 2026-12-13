@@ -1,0 +1,10 @@
+id = "local.always-sound"
+name = "Always Sound"
+version = "1.0.0"
+min_herdr_version = "0.9.5"
+description = "Play completion and request sounds even on the active tab. Disable built-in ui.sound to avoid duplicates."
+platforms = ["windows"]
+
+[[events]]
+on = "pane.agent_status_changed"
+command = ["powershell.exe", "-NoProfile", "-NonInteractive", "-STA", "-File", "notify.ps1"]
